@@ -1,0 +1,10 @@
+{
+  "mode": "mock",
+  "model": null,
+  "requested": 300,
+  "generated": 300,
+  "failed": 0,
+  "seconds": 0.03,
+  "conversations_per_second": 11542.58,
+  "seed": 42
+}

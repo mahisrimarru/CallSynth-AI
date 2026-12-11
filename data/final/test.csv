@@ -1,0 +1,390 @@
+conversation_id,intent,scenario,persona,resolution,n_turns,customer_text,transcript,split,source
+CS-00099,billing_inquiry,unexpected_charge,rushed,resolved,9,"Short on time, so I need some help understanding my NovaCare invoice from March 13. Can we do this fast? It's under meera.iyer34@example.com. The charge of $210.00 showed up on March 13 and I never authorised it. Do I need to do anything else on my side? Good. That's all I needed.","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: Short on time, so I need some help understanding my NovaCare invoice from March 13. Can we do this fast?
+Agent: I can look into that. Could you confirm the email on your account?
+Customer: It's under meera.iyer34@example.com. The charge of $210.00 showed up on March 13 and I never authorised it.
+Agent: Thanks, Meera Iyer. I see the $210.00 charge was for an add-on trial that converted. I've reversed it and it will return to your card in 3 to 5 days.
+Customer: Do I need to do anything else on my side?
+Agent: No, nothing further is needed from you. We'll take care of the rest.
+Customer: Good. That's all I needed.
+Agent: Glad I could help, Meera Iyer. Please reach out any time. Take care!",test,mock
+CS-00189,billing_inquiry,invoice_copy,confused,resolved,7,"Sorry, I'm a bit lost. I'm calling about my latest bill, something doesn't look right. Is that normal? My email is chen.reddy59@example.com. I need a copy of the invoice dated March 22 for my expense report. I think I get it. Thanks for explaining.","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: Sorry, I'm a bit lost. I'm calling about my latest bill, something doesn't look right. Is that normal?
+Agent: Sure. Can you verify your name and the email address linked to the account?
+Customer: My email is chen.reddy59@example.com. I need a copy of the invoice dated March 22 for my expense report.
+Agent: I found the invoice dated March 22. I've emailed a PDF copy to chen.reddy59@example.com just now.
+Customer: I think I get it. Thanks for explaining.
+Agent: Glad I could help, Chen Reddy. Please reach out any time. Take care!",test,mock
+CS-00215,billing_inquiry,unexpected_charge,polite,resolved,9,"Hello, can you explain a charge of $119.00 on my statement? It's under aarav.brown70@example.com. The charge of $119.00 showed up on December 4 and I never authorised it. Can you note that on my account please? That's perfect, thank you so much.","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: Hello, can you explain a charge of $119.00 on my statement?
+Agent: I can look into that. Could you confirm the email on your account?
+Customer: It's under aarav.brown70@example.com. The charge of $119.00 showed up on December 4 and I never authorised it.
+Agent: Thanks, Aarav Brown. I see the $119.00 charge was for an add-on trial that converted. I've reversed it and it will return to your card in 3 to 5 days.
+Customer: Can you note that on my account please?
+Agent: Of course, I've added a note to your account for reference.
+Customer: That's perfect, thank you so much.
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00268,billing_inquiry,billing_date_question,frustrated,escalated,9,"This is ridiculous. There is a billing question I need answered on my account. I've had enough of this. It's noah.khan6@example.com. Why was I billed on a different day this month? Do I need to do anything else on my side? Unbelievable, but okay. I expect that call soon.","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: This is ridiculous. There is a billing question I need answered on my account. I've had enough of this.
+Agent: Sure. Can you verify your name and the email address linked to the account?
+Customer: It's noah.khan6@example.com. Why was I billed on a different day this month?
+Agent: Your billing date shifted because of a plan change on February 21. I can't change it myself, so I've asked the billing team to review it.
+Customer: Do I need to do anything else on my side?
+Agent: No, nothing further is needed from you. We'll take care of the rest.
+Customer: Unbelievable, but okay. I expect that call soon.
+Agent: I've escalated this to our specialist team and they will contact you within one business day. Thanks for your patience.",test,mock
+CS-00114,cancel_subscription,switching_provider,casual,resolved,9,"yo, how do i cancel my Premium plan? omar.brown44@example.com. I'm switching to another smart-home provider. How long will this take? nice, appreciate it","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: yo, how do i cancel my Premium plan?
+Agent: I can help with that. May I have the email on the account?
+Customer: omar.brown44@example.com. I'm switching to another smart-home provider.
+Agent: No problem. Your subscription is cancelled effective today, and a confirmation is on its way to omar.brown44@example.com.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: nice, appreciate it
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00128,cancel_subscription,too_expensive,confused,resolved,9,"Sorry, I'm a bit lost. Please stop my monthly plan, I don't want to be billed anymore. Is that normal? It's fatima.nguyen76@example.com. The Basic plan costs more than I'm willing to pay. Can you note that on my account please? Ah, I see. That was easier than I thought.","Agent: Thank you for calling NovaHome support, this is Priya. How can I help you today?
+Customer: Sorry, I'm a bit lost. Please stop my monthly plan, I don't want to be billed anymore. Is that normal?
+Agent: I can help with that. May I have the email on the account?
+Customer: It's fatima.nguyen76@example.com. The Basic plan costs more than I'm willing to pay.
+Agent: Understood, Fatima Nguyen. I've cancelled your Basic plan and you'll keep access until the end of the billing period.
+Customer: Can you note that on my account please?
+Agent: Of course, I've added a note to your account for reference.
+Customer: Ah, I see. That was easier than I thought.
+Agent: Glad I could help, Fatima Nguyen. Please reach out any time. Take care!",test,mock
+CS-00170,cancel_subscription,too_expensive,casual,resolved,9,"yo, please stop my monthly plan, i don't want to be billed anymore It's olivia.nguyen17@example.com. The Basic plan costs more than I'm willing to pay. Do I need to do anything else on my side? cool that works, cheers","Agent: Good day, NovaHome support speaking. What can I help you with?
+Customer: yo, please stop my monthly plan, i don't want to be billed anymore
+Agent: Sorry to see you go. Could you confirm your name and account email?
+Customer: It's olivia.nguyen17@example.com. The Basic plan costs more than I'm willing to pay.
+Agent: Understood, Olivia Nguyen. I've cancelled your Basic plan and you'll keep access until the end of the billing period.
+Customer: Do I need to do anything else on my side?
+Agent: No, nothing further is needed from you. We'll take care of the rest.
+Customer: cool that works, cheers
+Agent: Glad I could help, Olivia Nguyen. Please reach out any time. Take care!",test,mock
+CS-00271,cancel_subscription,switching_provider,rushed,resolved,9,I only have a minute. I'd like to end my subscription effective immediately. Need this sorted today. lucas.hassan41@example.com. I'm switching to another smart-home provider. How long will this take? Good. That's all I needed.,"Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: I only have a minute. I'd like to end my subscription effective immediately. Need this sorted today.
+Agent: I can help with that. May I have the email on the account?
+Customer: lucas.hassan41@example.com. I'm switching to another smart-home provider.
+Agent: No problem. Your subscription is cancelled effective today, and a confirmation is on its way to lucas.hassan41@example.com.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: Good. That's all I needed.
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00096,complaint,repeated_issue,polite,escalated,9,"Good morning. I'm very unhappy with how my issue has been handled. This is my third call about the same NovaHub problem and it still isn't fixed. Just to be sure, will I get a confirmation message? Alright, I understand. Thank you for escalating it.","Agent: Thank you for calling NovaHome support, this is Priya. How can I help you today?
+Customer: Good morning. I'm very unhappy with how my issue has been handled.
+Agent: I'm sorry to hear that. Could you tell me what happened so I can document it properly?
+Customer: This is my third call about the same NovaHub problem and it still isn't fixed.
+Agent: I understand your frustration. I'm escalating to a senior case owner who will take full responsibility for fixing it.
+Customer: Just to be sure, will I get a confirmation message?
+Agent: Yes, a confirmation will be sent to diego.rossi6@example.com within a few minutes.
+Customer: Alright, I understand. Thank you for escalating it.
+Agent: I've escalated this to our specialist team and they will contact you within one business day. Thanks for your patience.",test,mock
+CS-00134,complaint,long_wait,confused,resolved,7,"Hello? I think your NovaHub has been nothing but trouble, and I'd like to complain. Sorry if this is a silly question. I waited on hold for 50 minutes last week and nobody called back. Oh okay, that makes sense now. Thank you.","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: Hello? I think your NovaHub has been nothing but trouble, and I'd like to complain. Sorry if this is a silly question.
+Agent: I'm sorry to hear that. Could you tell me what happened so I can document it properly?
+Customer: I waited on hold for 50 minutes last week and nobody called back.
+Agent: That isn't acceptable, Grace Patel. I've logged a formal complaint and added a $246.00 service credit to your account.
+Customer: Oh okay, that makes sense now. Thank you.
+Agent: Glad I could help, Grace Patel. Please reach out any time. Take care!",test,mock
+CS-00166,complaint,long_wait,polite,resolved,9,"Good morning. I want to file a complaint about my experience. I'd appreciate your help. I waited on hold for 50 minutes last week and nobody called back. How long will this take? Great, I really appreciate your help.","Agent: Good day, NovaHome support speaking. What can I help you with?
+Customer: Good morning. I want to file a complaint about my experience. I'd appreciate your help.
+Agent: I apologize for your experience. Please walk me through the issue.
+Customer: I waited on hold for 50 minutes last week and nobody called back.
+Agent: That isn't acceptable, Diego Lopez. I've logged a formal complaint and added a $43.00 service credit to your account.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: Great, I really appreciate your help.
+Agent: Is there anything else I can help you with today? ... Great, thank you for choosing NovaHome. Have a good day!",test,mock
+CS-00224,complaint,product_quality,rushed,resolved,9,"Short on time, so your NovaThermo has been nothing but trouble, and I'd like to complain. Need this sorted today. The NovaThermo feels cheap and the connection drops every day. Just to be sure, will I get a confirmation message? Perfect, thanks, bye.","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: Short on time, so your NovaThermo has been nothing but trouble, and I'd like to complain. Need this sorted today.
+Agent: I apologize for your experience. Please walk me through the issue.
+Customer: The NovaThermo feels cheap and the connection drops every day.
+Agent: Thank you for the honest feedback. I've submitted it to our product team and offered you a replacement under warranty.
+Customer: Just to be sure, will I get a confirmation message?
+Agent: Yes, a confirmation will be sent to liam.patel29@example.com within a few minutes.
+Customer: Perfect, thanks, bye.
+Agent: Is there anything else I can help you with today? ... Great, thank you for choosing NovaHome. Have a good day!",test,mock
+CS-00228,complaint,repeated_issue,polite,escalated,9,"Good morning. I want to file a complaint about my experience. Thank you. This is my third call about the same NovaCam problem and it still isn't fixed. Just to be sure, will I get a confirmation message? Alright, I understand. Thank you for escalating it.","Agent: Good day, NovaHome support speaking. What can I help you with?
+Customer: Good morning. I want to file a complaint about my experience. Thank you.
+Agent: I apologize for your experience. Please walk me through the issue.
+Customer: This is my third call about the same NovaCam problem and it still isn't fixed.
+Agent: I understand your frustration. I'm escalating to a senior case owner who will take full responsibility for fixing it.
+Customer: Just to be sure, will I get a confirmation message?
+Agent: Yes, a confirmation will be sent to elena.kim7@example.com within a few minutes.
+Customer: Alright, I understand. Thank you for escalating it.
+Agent: I've raised a priority ticket for you. A senior agent will call you back shortly. Thank you for holding.",test,mock
+CS-00155,delivery_address_change,apartment_details,frustrated,resolved,9,"I'm really annoyed. I need to change the delivery address on my order. I've had enough of this. ORD-849979. I forgot to include my apartment number. Do I need to do anything else on my side? Finally. Okay, that works.","Agent: Good day, NovaHome support speaking. What can I help you with?
+Customer: I'm really annoyed. I need to change the delivery address on my order. I've had enough of this.
+Agent: Let me see what I can do. Could you share the order ID and the new address?
+Customer: ORD-849979. I forgot to include my apartment number.
+Agent: I've added the unit details to the shipping label in Dublin and confirmed it by email at noah.nguyen75@example.com.
+Customer: Do I need to do anything else on my side?
+Agent: No, nothing further is needed from you. We'll take care of the rest.
+Customer: Finally. Okay, that works.
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00179,delivery_address_change,after_shipped,rushed,escalated,9,"Short on time, so I'm moving, so please redirect my package. ORD-414849. The parcel is out for delivery but I'll be in Toronto instead. How long will this take? Fine, just make sure they call today.","Agent: Thank you for calling NovaHome support, this is Priya. How can I help you today?
+Customer: Short on time, so I'm moving, so please redirect my package.
+Agent: Let me see what I can do. Could you share the order ID and the new address?
+Customer: ORD-414849. The parcel is out for delivery but I'll be in Toronto instead.
+Agent: It has already shipped, so I'll request a carrier redirect to Toronto. That isn't guaranteed, so a specialist will confirm with you.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: Fine, just make sure they call today.
+Agent: I've raised a priority ticket for you. A senior agent will call you back shortly. Thank you for holding.",test,mock
+CS-00200,delivery_address_change,apartment_details,casual,resolved,7,"yo, i need to change the delivery address on my order. lol ORD-402865. I forgot to include my apartment number. nice, appreciate it","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: yo, i need to change the delivery address on my order. lol
+Agent: I'll check the order status. What's the order number?
+Customer: ORD-402865. I forgot to include my apartment number.
+Agent: I've added the unit details to the shipping label in Chennai and confirmed it by email at ananya.iyer7@example.com.
+Customer: nice, appreciate it
+Agent: Glad I could help, Ananya Iyer. Please reach out any time. Take care!",test,mock
+CS-00208,delivery_address_change,after_shipped,casual,escalated,9,"hey i'm moving, so please redirect my package ORD-550513. The parcel is out for delivery but I'll be in Lyon instead. Just to be sure, will I get a confirmation message? ok no worries, i'll wait","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: hey i'm moving, so please redirect my package
+Agent: Let me see what I can do. Could you share the order ID and the new address?
+Customer: ORD-550513. The parcel is out for delivery but I'll be in Lyon instead.
+Agent: It has already shipped, so I'll request a carrier redirect to Lyon. That isn't guaranteed, so a specialist will confirm with you.
+Customer: Just to be sure, will I get a confirmation message?
+Agent: Yes, a confirmation will be sent to kenji.kim71@example.com within a few minutes.
+Customer: ok no worries, i'll wait
+Agent: I've raised a priority ticket for you. A senior agent will call you back shortly. Thank you for holding.",test,mock
+CS-00226,delivery_address_change,apartment_details,casual,resolved,9,"hi there i'm moving, so please redirect my package. lol ORD-507517. I forgot to include my apartment number. How long will this take? nice, appreciate it","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: hi there i'm moving, so please redirect my package. lol
+Agent: Let me see what I can do. Could you share the order ID and the new address?
+Customer: ORD-507517. I forgot to include my apartment number.
+Agent: I've added the unit details to the shipping label in Toronto and confirmed it by email at ravi.das80@example.com.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: nice, appreciate it
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00017,order_status,lost_package,frustrated,escalated,9,"I'm really annoyed. Can you check the status of order ORD-264136? I've had enough of this. ORD-264136 says delivered, but there is nothing at my door. How long will this take? So nobody can fix it now? Fine, escalate it.","Agent: Thank you for calling NovaHome support, this is Priya. How can I help you today?
+Customer: I'm really annoyed. Can you check the status of order ORD-264136? I've had enough of this.
+Agent: Happy to check. Can you give me the order number?
+Customer: ORD-264136 says delivered, but there is nothing at my door.
+Agent: I'm sorry about that. I've opened a lost-package investigation with the carrier and a specialist will follow up.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: So nobody can fix it now? Fine, escalate it.
+Agent: I've raised a priority ticket for you. A senior agent will call you back shortly. Thank you for holding.",test,mock
+CS-00029,order_status,delayed_shipment,confused,resolved,7,"Sorry, I'm a bit lost. I ordered a NovaCam on January 18 and haven't received anything yet. I don't really understand it. It's ORD-232731. The tracking page hasn't moved in four days. Oh okay, that makes sense now. Thank you.","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: Sorry, I'm a bit lost. I ordered a NovaCam on January 18 and haven't received anything yet. I don't really understand it.
+Agent: Sure, what's the order ID or the email used at checkout?
+Customer: It's ORD-232731. The tracking page hasn't moved in four days.
+Agent: I see a carrier delay at the regional hub. It's now expected by January 18, and I've added priority handling.
+Customer: Oh okay, that makes sense now. Thank you.
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00119,order_status,tracking_not_updating,casual,resolved,9,"hi there can you check the status of order ORD-300337? Order ORD-300337. The tracking link just says 'label created'. How long will this take? cool that works, cheers","Agent: Thank you for calling NovaHome support, this is Priya. How can I help you today?
+Customer: hi there can you check the status of order ORD-300337?
+Agent: Happy to check. Can you give me the order number?
+Customer: Order ORD-300337. The tracking link just says 'label created'.
+Agent: The label was created but the parcel was only scanned today. You'll see live tracking at aarav.khan98@example.com shortly.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: cool that works, cheers
+Agent: Is there anything else I can help you with today? ... Great, thank you for choosing NovaHome. Have a good day!",test,mock
+CS-00214,order_status,delayed_shipment,frustrated,resolved,9,"Look, I'd like a delivery update on my NovaThermo. Fix it please. It's ORD-607868. The tracking page hasn't moved in four days. How long will this take? Finally. Okay, that works.","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: Look, I'd like a delivery update on my NovaThermo. Fix it please.
+Agent: Sure, what's the order ID or the email used at checkout?
+Customer: It's ORD-607868. The tracking page hasn't moved in four days.
+Agent: I see a carrier delay at the regional hub. It's now expected by September 25, and I've added priority handling.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: Finally. Okay, that works.
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00291,order_status,tracking_not_updating,casual,resolved,9,hey i'd like a delivery update on my NovaCam. lol Order ORD-739244. The tracking link just says 'label created'. How long will this take? awesome thanks a ton,"Agent: Good day, NovaHome support speaking. What can I help you with?
+Customer: hey i'd like a delivery update on my NovaCam. lol
+Agent: Sure, what's the order ID or the email used at checkout?
+Customer: Order ORD-739244. The tracking link just says 'label created'.
+Agent: The label was created but the parcel was only scanned today. You'll see live tracking at isha.garcia11@example.com shortly.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: awesome thanks a ton
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00031,password_reset,account_locked,frustrated,escalated,9,"Look, the password reset email never arrived. I've had enough of this. john.silva41@example.com. It says my account is locked after too many attempts. How long will this take? Unbelievable, but okay. I expect that call soon.","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: Look, the password reset email never arrived. I've had enough of this.
+Agent: I can help you regain access. What's the email on the account?
+Customer: john.silva41@example.com. It says my account is locked after too many attempts.
+Agent: For security I can't unlock it directly. I've flagged your account for manual identity verification by our security team.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: Unbelievable, but okay. I expect that call soon.
+Agent: I've raised a priority ticket for you. A senior agent will call you back shortly. Thank you for holding.",test,mock
+CS-00118,password_reset,forgot_password,polite,resolved,9,"Hi, my account is locked and I can't get in. I'd appreciate your help. It's grace.miller23@example.com. I just can't remember the password at all. Can you note that on my account please? Great, I really appreciate your help.","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: Hi, my account is locked and I can't get in. I'd appreciate your help.
+Agent: I can help you regain access. What's the email on the account?
+Customer: It's grace.miller23@example.com. I just can't remember the password at all.
+Agent: Thanks. I've sent a secure reset link to grace.miller23@example.com. It expires in 30 minutes.
+Customer: Can you note that on my account please?
+Agent: Of course, I've added a note to your account for reference.
+Customer: Great, I really appreciate your help.
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00173,password_reset,account_locked,casual,escalated,9,"hey the password reset email never arrived. thx elena.petrov89@example.com. It says my account is locked after too many attempts. Can you note that on my account please? ok no worries, i'll wait","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: hey the password reset email never arrived. thx
+Agent: No worries. Please confirm your registered email and the last four digits of your phone number.
+Customer: elena.petrov89@example.com. It says my account is locked after too many attempts.
+Agent: For security I can't unlock it directly. I've flagged your account for manual identity verification by our security team.
+Customer: Can you note that on my account please?
+Agent: Of course, I've added a note to your account for reference.
+Customer: ok no worries, i'll wait
+Agent: I've raised a priority ticket for you. A senior agent will call you back shortly. Thank you for holding.",test,mock
+CS-00180,password_reset,reset_email_missing,frustrated,resolved,9,"Look, the password reset email never arrived. I've had enough of this. amara.khan42@example.com. I requested a reset three times and nothing came. Do I need to do anything else on my side? Finally. Okay, that works.","Agent: Good day, NovaHome support speaking. What can I help you with?
+Customer: Look, the password reset email never arrived. I've had enough of this.
+Agent: I can help you regain access. What's the email on the account?
+Customer: amara.khan42@example.com. I requested a reset three times and nothing came.
+Agent: I found the emails were blocked by a spam filter. I've re-sent one from a different address, so please check now.
+Customer: Do I need to do anything else on my side?
+Agent: No, nothing further is needed from you. We'll take care of the rest.
+Customer: Finally. Okay, that works.
+Agent: Glad I could help, Amara Khan. Please reach out any time. Take care!",test,mock
+CS-00010,plan_upgrade,premium_features,casual,resolved,9,"yo, i want more features, what are my upgrade options? lol I'd like person detection and 24/7 recording. Just to be sure, will I get a confirmation message? awesome thanks a ton","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: yo, i want more features, what are my upgrade options? lol
+Agent: Happy to help. Can you tell me your current plan and what you need?
+Customer: I'd like person detection and 24/7 recording.
+Agent: Those are on the Premium plan. I've switched you over starting today and sent the details to diego.patel86@example.com.
+Customer: Just to be sure, will I get a confirmation message?
+Agent: Yes, a confirmation will be sent to diego.patel86@example.com within a few minutes.
+Customer: awesome thanks a ton
+Agent: Glad I could help, Diego Patel. Please reach out any time. Take care!",test,mock
+CS-00052,plan_upgrade,more_cameras,polite,resolved,7,"Hi, I'm thinking of upgrading my NovaCare plan. Thank you. I'm on Basic and I've added more NovaCams, so I need more cloud storage. Great, I really appreciate your help.","Agent: Thank you for calling NovaHome support, this is Priya. How can I help you today?
+Customer: Hi, I'm thinking of upgrading my NovaCare plan. Thank you.
+Agent: Happy to help. Can you tell me your current plan and what you need?
+Customer: I'm on Basic and I've added more NovaCams, so I need more cloud storage.
+Agent: The Premium plan covers up to 10 cameras with 60 days of storage. I've upgraded you, and the prorated charge is $21.00.
+Customer: Great, I really appreciate your help.
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00104,plan_upgrade,pricing_compare,casual,pending,9,"hi there what does the Premium plan include? lol I'm not ready to upgrade yet. I just want to know the price difference first. How long will this take? cool that works, cheers","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: hi there what does the Premium plan include? lol
+Agent: Happy to help. Can you tell me your current plan and what you need?
+Customer: I'm not ready to upgrade yet. I just want to know the price difference first.
+Agent: Moving up to Premium would add $228.00 a month. I'll email a full comparison to olivia.garcia77@example.com so you can decide.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: cool that works, cheers
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00109,plan_upgrade,premium_features,polite,resolved,9,"Hi, I'm thinking of upgrading my NovaCare plan. I'd like person detection and 24/7 recording. Do I need to do anything else on my side? Great, I really appreciate your help.","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: Hi, I'm thinking of upgrading my NovaCare plan.
+Agent: Happy to help. Can you tell me your current plan and what you need?
+Customer: I'd like person detection and 24/7 recording.
+Agent: Those are on the Premium plan. I've switched you over starting today and sent the details to grace.miller37@example.com.
+Customer: Do I need to do anything else on my side?
+Agent: No, nothing further is needed from you. We'll take care of the rest.
+Customer: Great, I really appreciate your help.
+Agent: Is there anything else I can help you with today? ... Great, thank you for choosing NovaHome. Have a good day!",test,mock
+CS-00234,plan_upgrade,premium_features,rushed,resolved,9,"Short on time, so I'm thinking of upgrading my NovaCare plan. Need this sorted today. I'd like person detection and 24/7 recording. Just to be sure, will I get a confirmation message? Perfect, thanks, bye.","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: Short on time, so I'm thinking of upgrading my NovaCare plan. Need this sorted today.
+Agent: Happy to help. Can you tell me your current plan and what you need?
+Customer: I'd like person detection and 24/7 recording.
+Agent: Those are on the Premium plan. I've switched you over starting today and sent the details to aarav.petrov67@example.com.
+Customer: Just to be sure, will I get a confirmation message?
+Agent: Yes, a confirmation will be sent to aarav.petrov67@example.com within a few minutes.
+Customer: Perfect, thanks, bye.
+Agent: Glad I could help, Aarav Petrov. Please reach out any time. Take care!",test,mock
+CS-00016,refund_request,wrong_item,casual,resolved,9,hey how do i get a refund on the NovaCam i bought on July 28? lol Order ORD-106182. I ordered a NovaCam but received something else entirely. Do I need to do anything else on my side? awesome thanks a ton,"Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: hey how do i get a refund on the NovaCam i bought on July 28? lol
+Agent: I'm sorry to hear that. Could you share the order number and the reason for the refund?
+Customer: Order ORD-106182. I ordered a NovaCam but received something else entirely.
+Agent: Apologies for the mix-up. I've issued a refund of $185.49 and emailed a prepaid return label to kenji.iyer96@example.com.
+Customer: Do I need to do anything else on my side?
+Agent: No, nothing further is needed from you. We'll take care of the rest.
+Customer: awesome thanks a ton
+Agent: Glad I could help, Kenji Iyer. Please reach out any time. Take care!",test,mock
+CS-00047,refund_request,wrong_item,rushed,resolved,9,"Quick one, I want to return my NovaThermo and get a refund. Need this sorted today. Order ORD-841666. I ordered a NovaThermo but received something else entirely. Do I need to do anything else on my side? Okay great, thanks.","Agent: Thank you for calling NovaHome support, this is Priya. How can I help you today?
+Customer: Quick one, I want to return my NovaThermo and get a refund. Need this sorted today.
+Agent: I'm sorry to hear that. Could you share the order number and the reason for the refund?
+Customer: Order ORD-841666. I ordered a NovaThermo but received something else entirely.
+Agent: Apologies for the mix-up. I've issued a refund of $83.49 and emailed a prepaid return label to olivia.silva35@example.com.
+Customer: Do I need to do anything else on my side?
+Agent: No, nothing further is needed from you. We'll take care of the rest.
+Customer: Okay great, thanks.
+Agent: Is there anything else I can help you with today? ... Great, thank you for choosing NovaHome. Have a good day!",test,mock
+CS-00167,refund_request,change_of_mind,frustrated,escalated,9,"I'm really annoyed. How do I get a refund on the NovaHub I bought on October 24? I've had enough of this. It's order ORD-470858 from October 24. I just don't need the NovaHub anymore. How long will this take? Unbelievable, but okay. I expect that call soon.","Agent: Good day, NovaHome support speaking. What can I help you with?
+Customer: I'm really annoyed. How do I get a refund on the NovaHub I bought on October 24? I've had enough of this.
+Agent: I'm sorry to hear that. Could you share the order number and the reason for the refund?
+Customer: It's order ORD-470858 from October 24. I just don't need the NovaHub anymore.
+Agent: That order is outside our 30-day return window, so I can't approve it directly. I'll send it to a supervisor for a goodwill review.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: Unbelievable, but okay. I expect that call soon.
+Agent: I've escalated this to our specialist team and they will contact you within one business day. Thanks for your patience.",test,mock
+CS-00295,refund_request,wrong_item,casual,resolved,9,"hey i want to return my NovaHub and get a refund Order ORD-710805. I ordered a NovaHub but received something else entirely. Do I need to do anything else on my side? cool that works, cheers","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: hey i want to return my NovaHub and get a refund
+Agent: I can help with that. What's your order ID and what went wrong?
+Customer: Order ORD-710805. I ordered a NovaHub but received something else entirely.
+Agent: Apologies for the mix-up. I've issued a refund of $287.00 and emailed a prepaid return label to maria.johnson47@example.com.
+Customer: Do I need to do anything else on my side?
+Agent: No, nothing further is needed from you. We'll take care of the rest.
+Customer: cool that works, cheers
+Agent: Glad I could help, Maria Johnson. Please reach out any time. Take care!",test,mock
+CS-00126,technical_issue,firmware_update_failed,rushed,resolved,9,"I only have a minute. The NovaHome app keeps crashing whenever I open it. Can we do this fast? It's been stuck on 'updating firmware' for two hours. Just to be sure, will I get a confirmation message? Okay great, thanks.","Agent: Thank you for calling NovaHome support, this is Priya. How can I help you today?
+Customer: I only have a minute. The NovaHome app keeps crashing whenever I open it. Can we do this fast?
+Agent: Sorry about the trouble. Can you tell me what the indicator light is showing?
+Customer: It's been stuck on 'updating firmware' for two hours.
+Agent: Let's power-cycle it and retry the update. I've also pushed the latest firmware from our side. It's updating normally now.
+Customer: Just to be sure, will I get a confirmation message?
+Agent: Yes, a confirmation will be sent to maria.garcia77@example.com within a few minutes.
+Customer: Okay great, thanks.
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock
+CS-00216,technical_issue,app_crash,frustrated,escalated,9,"I'm really annoyed. The NovaHome app keeps crashing whenever I open it. This should not be so hard. I'm on my phone and the app closes right after the login screen. Can you note that on my account please? Unbelievable, but okay. I expect that call soon.","Agent: Good day, NovaHome support speaking. What can I help you with?
+Customer: I'm really annoyed. The NovaHome app keeps crashing whenever I open it. This should not be so hard.
+Agent: Let's troubleshoot. Which phone or device are you using, and what happens exactly?
+Customer: I'm on my phone and the app closes right after the login screen.
+Agent: That's a known bug in the last release. Our engineers are working on a fix, so I've logged your case to be notified.
+Customer: Can you note that on my account please?
+Agent: Of course, I've added a note to your account for reference.
+Customer: Unbelievable, but okay. I expect that call soon.
+Agent: I've escalated this to our specialist team and they will contact you within one business day. Thanks for your patience.",test,mock
+CS-00237,technical_issue,firmware_update_failed,frustrated,resolved,7,"I'm really annoyed. I'm having trouble getting my NovaThermo to connect. Fix it please. It's been stuck on 'updating firmware' for two hours. Finally. Okay, that works.","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: I'm really annoyed. I'm having trouble getting my NovaThermo to connect. Fix it please.
+Agent: Sorry about the trouble. Can you tell me what the indicator light is showing?
+Customer: It's been stuck on 'updating firmware' for two hours.
+Agent: Let's power-cycle it and retry the update. I've also pushed the latest firmware from our side. It's updating normally now.
+Customer: Finally. Okay, that works.
+Agent: Is there anything else I can help you with today? ... Great, thank you for choosing NovaHome. Have a good day!",test,mock
+CS-00262,technical_issue,device_offline,casual,resolved,9,"hi there something is wrong with my NovaHub, it won't respond The light is blinking orange and the app says my NovaHub is offline. How long will this take? awesome thanks a ton","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: hi there something is wrong with my NovaHub, it won't respond
+Agent: Let's troubleshoot. Which phone or device are you using, and what happens exactly?
+Customer: The light is blinking orange and the app says my NovaHub is offline.
+Agent: That pattern means no Wi-Fi. Please hold the reset button for 10 seconds and reconnect. I'll stay on the line... great, it's back online.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: awesome thanks a ton
+Agent: Is there anything else I can help you with today? ... Great, thank you for choosing NovaHome. Have a good day!",test,mock
+CS-00008,update_account_info,legal_name_change,confused,escalated,7,"Hello? I think I need to update the email address on my account. Is that normal? aarav.tanaka55@example.com. I got married and my surname is different now. I see. I'll wait for the call then, thanks.","Agent: Hello, you've reached NovaHome customer care. What can I do for you?
+Customer: Hello? I think I need to update the email address on my account. Is that normal?
+Agent: Sure thing. What is your current account email so I can pull it up?
+Customer: aarav.tanaka55@example.com. I got married and my surname is different now.
+Agent: Name changes need a document check, so I've submitted a request to our verification team for you.
+Customer: I see. I'll wait for the call then, thanks.
+Agent: I've escalated this to our specialist team and they will contact you within one business day. Thanks for your patience.",test,mock
+CS-00075,update_account_info,update_payment_method,confused,resolved,9,"Sorry, I'm a bit lost. I want to update my contact details. Sorry if this is a silly question. maria.sharma83@example.com. My card expired and I need to add a new one before February 11. Do I need to do anything else on my side? I think I get it. Thanks for explaining.","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: Sorry, I'm a bit lost. I want to update my contact details. Sorry if this is a silly question.
+Agent: Certainly. Can you verify your current email and full name first?
+Customer: maria.sharma83@example.com. My card expired and I need to add a new one before February 11.
+Agent: For your security I can't take card numbers over the phone. I've sent a secure link to maria.sharma83@example.com to update it.
+Customer: Do I need to do anything else on my side?
+Agent: No, nothing further is needed from you. We'll take care of the rest.
+Customer: I think I get it. Thanks for explaining.
+Agent: Glad I could help, Maria Sharma. Please reach out any time. Take care!",test,mock
+CS-00186,update_account_info,change_email,casual,resolved,9,hi there i want to update my contact details. thx Current email is maria.smith94@example.com. Please change it to a new address I'll give you. How long will this take? awesome thanks a ton,"Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: hi there i want to update my contact details. thx
+Agent: Certainly. Can you verify your current email and full name first?
+Customer: Current email is maria.smith94@example.com. Please change it to a new address I'll give you.
+Agent: Done, Maria Smith. I've sent a verification link to the new address, so click it to complete the change.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: awesome thanks a ton
+Agent: Is there anything else I can help you with today? ... Great, thank you for choosing NovaHome. Have a good day!",test,mock
+CS-00256,update_account_info,update_payment_method,casual,resolved,7,"hey can you change my payment method? lol elena.iyer75@example.com. My card expired and I need to add a new one before June 22. nice, appreciate it","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: hey can you change my payment method? lol
+Agent: Sure thing. What is your current account email so I can pull it up?
+Customer: elena.iyer75@example.com. My card expired and I need to add a new one before June 22.
+Agent: For your security I can't take card numbers over the phone. I've sent a secure link to elena.iyer75@example.com to update it.
+Customer: nice, appreciate it
+Agent: Is there anything else I can help you with today? ... Great, thank you for choosing NovaHome. Have a good day!",test,mock
+CS-00283,update_account_info,change_email,frustrated,resolved,9,"Look, I need to update the email address on my account. I've had enough of this. Current email is fatima.garcia20@example.com. Please change it to a new address I'll give you. How long will this take? Finally. Okay, that works.","Agent: Hi, thanks for contacting NovaHome. How may I assist you?
+Customer: Look, I need to update the email address on my account. I've had enough of this.
+Agent: Sure thing. What is your current account email so I can pull it up?
+Customer: Current email is fatima.garcia20@example.com. Please change it to a new address I'll give you.
+Agent: Done, Fatima Garcia. I've sent a verification link to the new address, so click it to complete the change.
+Customer: How long will this take?
+Agent: It is usually completed within 24 to 48 hours.
+Customer: Finally. Okay, that works.
+Agent: You're all set. Thanks for calling NovaHome, and have a wonderful day.",test,mock

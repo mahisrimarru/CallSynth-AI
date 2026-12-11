@@ -1,0 +1,44 @@
+{
+  "cleaning_log": {
+    "input": 300,
+    "dropped_structural": 0,
+    "dropped_exact_duplicates": 0,
+    "dropped_near_duplicates": 0,
+    "dropped_suspected_mislabeled": 0,
+    "after_cleaning": 300,
+    "after_balancing": 300
+  },
+  "total": 300,
+  "per_intent": {
+    "billing_inquiry": 30,
+    "cancel_subscription": 30,
+    "complaint": 30,
+    "delivery_address_change": 30,
+    "order_status": 30,
+    "password_reset": 30,
+    "plan_upgrade": 30,
+    "refund_request": 30,
+    "technical_issue": 30,
+    "update_account_info": 30
+  },
+  "per_split": {
+    "train": 210,
+    "val": 45,
+    "test": 45
+  },
+  "per_persona": {
+    "rushed": 72,
+    "confused": 62,
+    "polite": 60,
+    "casual": 58,
+    "frustrated": 48
+  },
+  "per_resolution": {
+    "resolved": 200,
+    "escalated": 90,
+    "pending": 10
+  },
+  "avg_turns": 8.51,
+  "baseline_accuracy": 1.0,
+  "baseline_macro_f1": 1.0
+}

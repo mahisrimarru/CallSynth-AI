@@ -1,0 +1,79 @@
+{
+  "total_conversations": 300,
+  "coverage": {
+    "per_intent": {
+      "cancel_subscription": 30,
+      "technical_issue": 30,
+      "refund_request": 30,
+      "complaint": 30,
+      "password_reset": 30,
+      "update_account_info": 30,
+      "plan_upgrade": 30,
+      "order_status": 30,
+      "delivery_address_change": 30,
+      "billing_inquiry": 30
+    },
+    "missing_intents": [],
+    "scenario_coverage": "30/30",
+    "per_persona": {
+      "confused": 62,
+      "casual": 58,
+      "rushed": 72,
+      "polite": 60,
+      "frustrated": 48
+    },
+    "per_resolution": {
+      "escalated": 90,
+      "resolved": 200,
+      "pending": 10
+    }
+  },
+  "structure": {
+    "conversations_with_issues": 0,
+    "issue_counts": {},
+    "flagged_ids": {}
+  },
+  "diversity": {
+    "distinct_1": 0.036,
+    "distinct_2": 0.1441,
+    "distinct_3": 0.2345,
+    "avg_turns": 8.51,
+    "avg_customer_words": 39.8,
+    "intra_intent_similarity": {
+      "billing_inquiry": 0.2167,
+      "cancel_subscription": 0.1936,
+      "complaint": 0.2678,
+      "delivery_address_change": 0.2136,
+      "order_status": 0.2074,
+      "password_reset": 0.2122,
+      "plan_upgrade": 0.2276,
+      "refund_request": 0.2251,
+      "technical_issue": 0.2628,
+      "update_account_info": 0.229
+    }
+  },
+  "duplicates": {
+    "exact": 0,
+    "near": 0,
+    "near_threshold": 0.95,
+    "exact_ids": [],
+    "near_ids": []
+  },
+  "intent_consistency": {
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "per_intent_f1": {
+      "billing_inquiry": 1.0,
+      "cancel_subscription": 1.0,
+      "complaint": 1.0,
+      "delivery_address_change": 1.0,
+      "order_status": 1.0,
+      "password_reset": 1.0,
+      "plan_upgrade": 1.0,
+      "refund_request": 1.0,
+      "technical_issue": 1.0,
+      "update_account_info": 1.0
+    }
+  },
+  "suspected_mislabeled": []
+}

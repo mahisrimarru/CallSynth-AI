@@ -1,0 +1,324 @@
+# Intent taxonomy + scenario specification for CallSynth AI.
+# Edit this file to add intents, scenarios or personas -- no code changes needed.
+
+company:
+  name: NovaHome
+  description: A smart-home company selling the NovaHub (hub), NovaCam (camera) and NovaThermo (thermostat), with an optional monthly NovaCare subscription.
+
+common:
+  greetings:
+    - "Thank you for calling {company} support, this is Priya. How can I help you today?"
+    - "Hello, you've reached {company} customer care. What can I do for you?"
+    - "Hi, thanks for contacting {company}. How may I assist you?"
+    - "Good day, {company} support speaking. What can I help you with?"
+  followup_pairs:
+    - ["Just to be sure, will I get a confirmation message?", "Yes, a confirmation will be sent to {email} within a few minutes."]
+    - ["How long will this take?", "It is usually completed within 24 to 48 hours."]
+    - ["Do I need to do anything else on my side?", "No, nothing further is needed from you. We'll take care of the rest."]
+    - ["Can you note that on my account please?", "Of course, I've added a note to your account for reference."]
+  closings_resolved:
+    - "Is there anything else I can help you with today? ... Great, thank you for choosing {company}. Have a good day!"
+    - "Glad I could help, {name}. Please reach out any time. Take care!"
+    - "You're all set. Thanks for calling {company}, and have a wonderful day."
+  closings_escalated:
+    - "I've escalated this to our specialist team and they will contact you within one business day. Thanks for your patience."
+    - "I've raised a priority ticket for you. A senior agent will call you back shortly. Thank you for holding."
+
+personas:
+  polite:
+    prefixes: ["Hi, ", "Hello, ", "Good morning. "]
+    suffixes: [" Thank you.", " I'd appreciate your help.", ""]
+    reactions_resolved: ["That's perfect, thank you so much.", "Great, I really appreciate your help.", "Wonderful, that sorts it out. Thanks!"]
+    reactions_escalated: ["Alright, I understand. Thank you for escalating it.", "Okay, I'll wait for their call. Thanks for trying."]
+  frustrated:
+    prefixes: ["Look, ", "This is ridiculous. ", "I'm really annoyed. "]
+    suffixes: [" I've had enough of this.", " This should not be so hard.", " Fix it please."]
+    reactions_resolved: ["Finally. Okay, that works.", "Fine, as long as it actually gets done this time.", "About time. Alright, thanks."]
+    reactions_escalated: ["So nobody can fix it now? Fine, escalate it.", "Unbelievable, but okay. I expect that call soon."]
+  confused:
+    prefixes: ["Um, hi, I'm not sure how this works, but ", "Sorry, I'm a bit lost. ", "Hello? I think "]
+    suffixes: [" I don't really understand it.", " Is that normal?", " Sorry if this is a silly question."]
+    reactions_resolved: ["Oh okay, that makes sense now. Thank you.", "I think I get it. Thanks for explaining.", "Ah, I see. That was easier than I thought."]
+    reactions_escalated: ["Oh, okay. So someone else will help me? Alright.", "I see. I'll wait for the call then, thanks."]
+  rushed:
+    prefixes: ["Quick one, ", "I only have a minute. ", "Short on time, so "]
+    suffixes: [" Can we do this fast?", "", " Need this sorted today."]
+    reactions_resolved: ["Perfect, thanks, bye.", "Good. That's all I needed.", "Okay great, thanks."]
+    reactions_escalated: ["Fine, just make sure they call today.", "Okay, hurry them up please."]
+  casual:
+    prefixes: ["hey ", "yo, ", "hi there "]
+    suffixes: [" thx", " lol", ""]
+    reactions_resolved: ["awesome thanks a ton", "cool that works, cheers", "nice, appreciate it"]
+    reactions_escalated: ["ok no worries, i'll wait", "alright cool let me know"]
+
+intents:
+
+  billing_inquiry:
+    description: Customer asks about a charge, invoice or billing date on their account.
+    openers:
+      - "I'm calling about my latest bill, something doesn't look right."
+      - "Can you explain a charge of {amount} on my statement?"
+      - "I need some help understanding my NovaCare invoice from {date}."
+      - "There is a billing question I need answered on my account."
+    agent_asks:
+      - "I can look into that. Could you confirm the email on your account?"
+      - "Sure. Can you verify your name and the email address linked to the account?"
+    scenarios:
+      - name: unexpected_charge
+        description: Customer sees a charge they do not recognise.
+        detail: "It's under {email}. The charge of {amount} showed up on {date} and I never authorised it."
+        resolution: "Thanks, {name}. I see the {amount} charge was for an add-on trial that converted. I've reversed it and it will return to your card in 3 to 5 days."
+        outcome: resolved
+      - name: invoice_copy
+        description: Customer needs a copy of an invoice for records.
+        detail: "My email is {email}. I need a copy of the invoice dated {date} for my expense report."
+        resolution: "I found the invoice dated {date}. I've emailed a PDF copy to {email} just now."
+        outcome: resolved
+      - name: billing_date_question
+        description: Customer asks why or when they are billed.
+        detail: "It's {email}. Why was I billed on a different day this month?"
+        resolution: "Your billing date shifted because of a plan change on {date}. I can't change it myself, so I've asked the billing team to review it."
+        outcome: escalated
+
+  refund_request:
+    description: Customer wants money back for a product or charge.
+    openers:
+      - "I'd like to request a refund for my {product}."
+      - "My order {order_id} is not what I expected and I want my money back."
+      - "How do I get a refund on the {product} I bought on {date}?"
+      - "I want to return my {product} and get a refund."
+    agent_asks:
+      - "I'm sorry to hear that. Could you share the order number and the reason for the refund?"
+      - "I can help with that. What's your order ID and what went wrong?"
+    scenarios:
+      - name: damaged_item
+        description: Item arrived damaged.
+        detail: "The order is {order_id}. The {product} arrived with a cracked casing."
+        resolution: "I'm so sorry about that, {name}. I've approved a full refund of {amount}, and it'll appear in 5 to 7 business days. No need to return it."
+        outcome: resolved
+      - name: wrong_item
+        description: Customer received the wrong item.
+        detail: "Order {order_id}. I ordered a {product} but received something else entirely."
+        resolution: "Apologies for the mix-up. I've issued a refund of {amount} and emailed a prepaid return label to {email}."
+        outcome: resolved
+      - name: change_of_mind
+        description: Return window may have passed.
+        detail: "It's order {order_id} from {date}. I just don't need the {product} anymore."
+        resolution: "That order is outside our 30-day return window, so I can't approve it directly. I'll send it to a supervisor for a goodwill review."
+        outcome: escalated
+
+  order_status:
+    description: Customer asks where their order is or when it will arrive.
+    openers:
+      - "Where is my order? It was supposed to arrive already."
+      - "Can you check the status of order {order_id}?"
+      - "I ordered a {product} on {date} and haven't received anything yet."
+      - "I'd like a delivery update on my {product}."
+    agent_asks:
+      - "Happy to check. Can you give me the order number?"
+      - "Sure, what's the order ID or the email used at checkout?"
+    scenarios:
+      - name: delayed_shipment
+        description: Shipment is late.
+        detail: "It's {order_id}. The tracking page hasn't moved in four days."
+        resolution: "I see a carrier delay at the regional hub. It's now expected by {date}, and I've added priority handling."
+        outcome: resolved
+      - name: tracking_not_updating
+        description: Customer cannot see tracking info.
+        detail: "Order {order_id}. The tracking link just says 'label created'."
+        resolution: "The label was created but the parcel was only scanned today. You'll see live tracking at {email} shortly."
+        outcome: resolved
+      - name: lost_package
+        description: Package marked delivered but not received.
+        detail: "{order_id} says delivered, but there is nothing at my door."
+        resolution: "I'm sorry about that. I've opened a lost-package investigation with the carrier and a specialist will follow up."
+        outcome: escalated
+
+  cancel_subscription:
+    description: Customer wants to end their NovaCare subscription.
+    openers:
+      - "I want to cancel my NovaCare subscription."
+      - "Please stop my monthly plan, I don't want to be billed anymore."
+      - "How do I cancel my {plan} plan?"
+      - "I'd like to end my subscription effective immediately."
+    agent_asks:
+      - "I can help with that. May I have the email on the account?"
+      - "Sorry to see you go. Could you confirm your name and account email?"
+    scenarios:
+      - name: too_expensive
+        description: Customer finds plan too costly.
+        detail: "It's {email}. The {plan} plan costs more than I'm willing to pay."
+        resolution: "Understood, {name}. I've cancelled your {plan} plan and you'll keep access until the end of the billing period."
+        outcome: resolved
+      - name: switching_provider
+        description: Customer moves to a competitor.
+        detail: "{email}. I'm switching to another smart-home provider."
+        resolution: "No problem. Your subscription is cancelled effective today, and a confirmation is on its way to {email}."
+        outcome: resolved
+      - name: billing_after_cancel
+        description: Customer was charged after previously cancelling.
+        detail: "{email}. I cancelled in {date} but was still charged {amount}."
+        resolution: "That shouldn't have happened. I've refunded {amount}, but I'll have the billing team check why the cancellation didn't register."
+        outcome: escalated
+
+  technical_issue:
+    description: Customer reports a device or app malfunction.
+    openers:
+      - "My {product} stopped working this morning."
+      - "The NovaHome app keeps crashing whenever I open it."
+      - "I'm having trouble getting my {product} to connect."
+      - "Something is wrong with my {product}, it won't respond."
+    agent_asks:
+      - "Sorry about the trouble. Can you tell me what the indicator light is showing?"
+      - "Let's troubleshoot. Which phone or device are you using, and what happens exactly?"
+    scenarios:
+      - name: device_offline
+        description: Device shows offline.
+        detail: "The light is blinking orange and the app says my {product} is offline."
+        resolution: "That pattern means no Wi-Fi. Please hold the reset button for 10 seconds and reconnect. I'll stay on the line... great, it's back online."
+        outcome: resolved
+      - name: firmware_update_failed
+        description: Firmware update stuck or failed.
+        detail: "It's been stuck on 'updating firmware' for two hours."
+        resolution: "Let's power-cycle it and retry the update. I've also pushed the latest firmware from our side. It's updating normally now."
+        outcome: resolved
+      - name: app_crash
+        description: Mobile app crashes.
+        detail: "I'm on my phone and the app closes right after the login screen."
+        resolution: "That's a known bug in the last release. Our engineers are working on a fix, so I've logged your case to be notified."
+        outcome: escalated
+
+  password_reset:
+    description: Customer cannot log in and needs a password or access recovery.
+    openers:
+      - "I forgot my password and can't log in."
+      - "I need to reset my password."
+      - "My account is locked and I can't get in."
+      - "The password reset email never arrived."
+    agent_asks:
+      - "I can help you regain access. What's the email on the account?"
+      - "No worries. Please confirm your registered email and the last four digits of your phone number."
+    scenarios:
+      - name: forgot_password
+        description: Standard forgotten password.
+        detail: "It's {email}. I just can't remember the password at all."
+        resolution: "Thanks. I've sent a secure reset link to {email}. It expires in 30 minutes."
+        outcome: resolved
+      - name: reset_email_missing
+        description: Reset email not received.
+        detail: "{email}. I requested a reset three times and nothing came."
+        resolution: "I found the emails were blocked by a spam filter. I've re-sent one from a different address, so please check now."
+        outcome: resolved
+      - name: account_locked
+        description: Too many failed attempts.
+        detail: "{email}. It says my account is locked after too many attempts."
+        resolution: "For security I can't unlock it directly. I've flagged your account for manual identity verification by our security team."
+        outcome: escalated
+
+  update_account_info:
+    description: Customer wants to change profile, contact or payment details.
+    openers:
+      - "I need to update the email address on my account."
+      - "Can you change my payment method?"
+      - "I've changed my name and need my account updated."
+      - "I want to update my contact details."
+    agent_asks:
+      - "Certainly. Can you verify your current email and full name first?"
+      - "Sure thing. What is your current account email so I can pull it up?"
+    scenarios:
+      - name: change_email
+        description: Update email address.
+        detail: "Current email is {email}. Please change it to a new address I'll give you."
+        resolution: "Done, {name}. I've sent a verification link to the new address, so click it to complete the change."
+        outcome: resolved
+      - name: update_payment_method
+        description: Replace card on file.
+        detail: "{email}. My card expired and I need to add a new one before {date}."
+        resolution: "For your security I can't take card numbers over the phone. I've sent a secure link to {email} to update it."
+        outcome: resolved
+      - name: legal_name_change
+        description: Name change needing documents.
+        detail: "{email}. I got married and my surname is different now."
+        resolution: "Name changes need a document check, so I've submitted a request to our verification team for you."
+        outcome: escalated
+
+  plan_upgrade:
+    description: Customer wants to upgrade or compare subscription plans.
+    openers:
+      - "I'm thinking of upgrading my NovaCare plan."
+      - "What does the {plan} plan include?"
+      - "Can I move to a higher plan?"
+      - "I want more features, what are my upgrade options?"
+    agent_asks:
+      - "Great to hear. Which plan are you on right now, and what are you hoping to get?"
+      - "Happy to help. Can you tell me your current plan and what you need?"
+    scenarios:
+      - name: more_cameras
+        description: Needs more camera storage or devices.
+        detail: "I'm on Basic and I've added more NovaCams, so I need more cloud storage."
+        resolution: "The {plan} plan covers up to 10 cameras with 60 days of storage. I've upgraded you, and the prorated charge is {amount}."
+        outcome: resolved
+      - name: premium_features
+        description: Wants a feature set only on higher tier.
+        detail: "I'd like person detection and 24/7 recording."
+        resolution: "Those are on the {plan} plan. I've switched you over starting today and sent the details to {email}."
+        outcome: resolved
+      - name: pricing_compare
+        description: Wants a quote before deciding.
+        detail: "I'm not ready to upgrade yet. I just want to know the price difference first."
+        resolution: "Moving up to {plan} would add {amount} a month. I'll email a full comparison to {email} so you can decide."
+        outcome: pending
+
+  delivery_address_change:
+    description: Customer wants to change the shipping address of an order.
+    openers:
+      - "I need to change the delivery address on my order."
+      - "I entered the wrong address for order {order_id}."
+      - "Can you ship my {product} to a different address?"
+      - "I'm moving, so please redirect my package."
+    agent_asks:
+      - "I'll check the order status. What's the order number?"
+      - "Let me see what I can do. Could you share the order ID and the new address?"
+    scenarios:
+      - name: before_shipping
+        description: Order not shipped yet.
+        detail: "It's {order_id}. The new address is in {city}."
+        resolution: "Good news, it hasn't shipped yet. I've updated the address to {city} and sent a confirmation to {email}."
+        outcome: resolved
+      - name: after_shipped
+        description: Order already in transit.
+        detail: "{order_id}. The parcel is out for delivery but I'll be in {city} instead."
+        resolution: "It has already shipped, so I'll request a carrier redirect to {city}. That isn't guaranteed, so a specialist will confirm with you."
+        outcome: escalated
+      - name: apartment_details
+        description: Missing apartment or unit info.
+        detail: "{order_id}. I forgot to include my apartment number."
+        resolution: "I've added the unit details to the shipping label in {city} and confirmed it by email at {email}."
+        outcome: resolved
+
+  complaint:
+    description: Customer expresses dissatisfaction with service or product quality.
+    openers:
+      - "I want to file a complaint about my experience."
+      - "I'm very unhappy with how my issue has been handled."
+      - "I need to speak to someone about the poor service I've received."
+      - "Your {product} has been nothing but trouble, and I'd like to complain."
+    agent_asks:
+      - "I'm sorry to hear that. Could you tell me what happened so I can document it properly?"
+      - "I apologize for your experience. Please walk me through the issue."
+    scenarios:
+      - name: long_wait
+        description: Waited too long for support.
+        detail: "I waited on hold for 50 minutes last week and nobody called back."
+        resolution: "That isn't acceptable, {name}. I've logged a formal complaint and added a {amount} service credit to your account."
+        outcome: resolved
+      - name: repeated_issue
+        description: Same issue never fixed.
+        detail: "This is my third call about the same {product} problem and it still isn't fixed."
+        resolution: "I understand your frustration. I'm escalating to a senior case owner who will take full responsibility for fixing it."
+        outcome: escalated
+      - name: product_quality
+        description: Dissatisfied with product quality.
+        detail: "The {product} feels cheap and the connection drops every day."
+        resolution: "Thank you for the honest feedback. I've submitted it to our product team and offered you a replacement under warranty."
+        outcome: resolved
